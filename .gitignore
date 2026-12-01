@@ -1,0 +1,19 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+
+# Dev-C++
+*.layout
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.db
+*.sqlite
+
+# OS
+Thumbs.db
+desktop.ini
